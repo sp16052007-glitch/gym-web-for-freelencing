@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONFIT | Build Your Strongest Self</title>
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Header / Navbar -->
+    <header class="navbar-container">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                IRON<span>FIT</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#trainers" class="nav-link">Trainers</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#bmi" class="nav-link">BMI Calculator</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#pricing" class="btn btn-primary nav-cta">Join Now</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="reveal">BUILD YOUR<br><span class="accent-text">STRONGEST SELF</span></h1>
+            <p class="reveal">At IRONFIT, we provide elite training programs, state-of-the-art modern equipment, and certified professional guidance to help you unlock your physical and mental peak potential.</p>
+            <div class="hero-buttons reveal">
+                <a href="#pricing" class="btn btn-primary">JOIN NOW</a>
+                <a href="#programs" class="btn btn-secondary">EXPLORE PROGRAMS</a>
+            </div>
+        </div>
+
+        <!-- Stats Counter Section -->
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3 class="stat-number" data-target="10">0</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number" data-target="5000">0</h3>
+                <p>Happy Members</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number" data-target="20">0</h3>
+                <p>Expert Trainers</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number" data-target="50">0</h3>
+                <p>Weekly Classes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding reveal">
+        <div class="about-grid">
+            <div class="about-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800&auto=format&fit=crop" alt="Gym Workout" class="about-img">
+                <div class="accent-box"></div>
+            </div>
+            <div class="about-content">
+                <div class="section-header">
+                    <span class="section-subtitle">ABOUT IRONFIT</span>
+                    <h2 class="section-title">CHALLENGE YOUR LIMITS</h2>
+                    <p class="section-description">We are more than just a gym. IRONFIT is an ultra-premium training destination dedicated to fostering strength, endurance, and longevity. Our custom layout is engineered to offer an elite standard of training.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-dumbbell feature-icon"></i>
+                        <div>
+                            <h4>Modern Equipment</h4>
+                            <p>Top-tier biomechanical strength structures and premium cardio systems.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-user-shield feature-icon"></i>
+                        <div>
+                            <h4>Expert Trainers</h4>
+                            <p>Direct certified guidance focused purely on your athletic development.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-person-running feature-icon"></i>
+                        <div>
+                            <h4>Personalized Plans</h4>
+                            <p>Custom training protocols built for your specific physical objectives.</p>
+                        </div>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-clock feature-icon"></i>
+                        <div>
+                            <h4>24/7 Premium Access</h4>
+                            <p>Complete workspace control to fit your active professional schedule.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs-section section-padding reveal">
+        <div class="section-header center-align">
+            <span class="section-subtitle">OUR PROGRAMS</span>
+            <h2 class="section-title">TAILORED TRAINING PROTOCOLS</h2>
+        </div>
+
+        <div class="programs-grid">
+            <div class="program-card">
+                <div class="program-icon-box">
+                    <i class="fa-solid fa-weight-hanging"></i>
+                </div>
+                <h3>Strength Training</h3>
+                <p>Master fundamental bar mechanics, compound movements, and build raw structural load capability.</p>
+                <a href="#contact" class="program-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="program-card">
+                <div class="program-icon-box">
+                    <i class="fa-solid fa-mound"></i>
+                </div>
+                <h3>Muscle Building</h3>
+                <p>Scientific hypertrophy programming configured to stimulate consistent fiber growth and volume expansion.</p>
+                <a href="#contact" class="program-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="program-card">
+                <div class="program-icon-box">
+                    <i class="fa-solid fa-person-swimming"></i>
+                </div>
+                <h3>Weight Training</h3>
+                <p>Dynamic movement paths targeting body recomposition, metabolic speed, and active tone optimization.</p>
+                <a href="#contact" class="program-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="program-card">
+                <div class="program-icon-box">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <h3>Cardio Fitness</h3>
+                <p>Condition your cardiovascular endurance thresholds through high-energy metabolic training setups.</p>
+                <a href="#contact" class="program-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="program-card">
+                <div class="program-icon-box">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h3>CrossFit</h3>
+                <p>High-intensity physical configurations challenging speed, dynamic mobility, and functional power output.</p>
+                <a href="#contact" class="program-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="program-card">
+                <div class="program-icon-box">
+                    <i class="fa-solid fa-user-check"></i>
+                </div>
+                <h3>Personal Training</h3>
+                <p>One-on-one focused attention, posture evaluation, customized progress trackers, and direct accountability.</p>
+                <a href="#contact" class="program-btn">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-section section-padding reveal">
+        <div class="why-grid">
+            <div class="why-content">
+                <div class="section-header">
+                    <span class="section-subtitle">WHY CHOOSE IRONFIT</span>
+                    <h2 class="section-title">THE AREA'S PREMIER FITNESS COMMUNITY</h2>
+                    <p class="section-description">We combine specialized methodology, an inspiring high-energy environment, and unparalleled attention to detail to deliver real athletic outcomes for our members.</p>
+                </div>
+
+                <div class="why-points">
+                    <div class="why-point">
+                        <div class="why-point-num">01</div>
+                        <div>
+                            <h4>Certified Athletic Directors</h4>
+                            <p>Our team holds top-tier national certifications in strength and human performance design.</p>
+                        </div>
+                    </div>
+                    <div class="why-point">
+                        <div class="why-point-num">02</div>
+                        <div>
+                            <h4>Professional Gym Grade Equipment</h4>
+                            <p>Work out on premium commercial plates, elite selectorized platforms, and precision rigs.</p>
+                        </div>
+                    </div>
+                    <div class="why-point">
+                        <div class="why-point-num">03</div>
+                        <div>
+                            <h4>Structured Membership Tiers</h4>
+                            <p>Zero contract options, predictable pricing rules, and straightforward guest access policies.</p>
+                        </div>
+                    </div>
+                    <div class="why-point">
+                        <div class="why-point-num">04</div>
+                        <div>
+                            <h4>Individual Diet & Lifestyle Support</h4>
+                            <p>Personal macro evaluations and recovery protocol suggestions to align with physical workload.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="why-image">
+                <div class="why-img-overlay"></div>
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920&auto=format&fit=crop" alt="Premium Gym Equipment">
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers-section section-padding reveal">
+        <div class="section-header center-align">
+            <span class="section-subtitle">EXPERT TEAM</span>
+            <h2 class="section-title">TRAIN WITH THE PROFESSIONALS</h2>
+        </div>
+
+        <div class="trainers-grid">
+            <div class="trainer-card">
+                <div class="trainer-img-box">
+                    <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=400&auto=format&fit=crop" alt="Alex Morgan">
+                </div>
+                <div class="trainer-info">
+                    <h3>Alex Morgan</h3>
+                    <span class="trainer-role">Strength Coach</span>
+                    <div class="trainer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trainer-card">
+                <div class="trainer-img-box">
+                    <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?q=80&w=400&auto=format&fit=crop" alt="Sarah Wilson">
+                </div>
+                <div class="trainer-info">
+                    <h3>Sarah Wilson</h3>
+                    <span class="trainer-role">Fitness Trainer</span>
+                    <div class="trainer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trainer-card">
+                <div class="trainer-img-box">
+                    <img src="https://images.unsplash.com/photo-1605296867304-46d5465a25f1?q=80&w=400&auto=format&fit=crop" alt="Daniel Carter">
+                </div>
+                <div class="trainer-info">
+                    <h3>Daniel Carter</h3>
+                    <span class="trainer-role">CrossFit Coach</span>
+                    <div class="trainer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trainer-card">
+                <div class="trainer-img-box">
+                    <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=400&auto=format&fit=crop" alt="Emma Davis">
+                </div>
+                <div class="trainer-info">
+                    <h3>Emma Davis</h3>
+                    <span class="trainer-role">Nutrition & Fitness</span>
+                    <div class="trainer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section section-padding reveal">
+        <div class="section-header center-align">
+            <span class="section-subtitle">MEMBERSHIP TIERS</span>
+            <h2 class="section-title">CHOOSE YOUR PERFECT LEVEL</h2>
+        </div>
+
+        <div class="pricing-grid">
+            <!-- Basic Plan -->
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>BASIC</h3>
+                    <div class="price">
+                        <span class="currency">₹</span>999<span class="duration">/month</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Standard Access Hours</li>
+                    <li><i class="fas fa-check"></i> Access to all Cardio Areas</li>
+                    <li><i class="fas fa-check"></i> Clean Locker Facilities</li>
+                    <li class="disabled"><i class="fas fa-times"></i> Specialized Group Classes</li>
+                    <li class="disabled"><i class="fas fa-times"></i> Dedicated Personal Coach</li>
+                    <li class="disabled"><i class="fas fa-times"></i> Customized Nutrition Guide</li>
+                </ul>
+                <button class="btn btn-secondary plan-btn" data-plan="Basic">Select Plan</button>
+            </div>
+
+            <!-- Pro Plan (Most Popular) -->
+            <div class="pricing-card popular">
+                <div class="popular-tag">MOST POPULAR</div>
+                <div class="pricing-header">
+                    <h3>PRO</h3>
+                    <div class="price">
+                        <span class="currency">₹</span>1,999<span class="duration">/month</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Full 24/7 Facility Access</li>
+                    <li><i class="fas fa-check"></i> Unlimited Cardio & Weights</li>
+                    <li><i class="fas fa-check"></i> Locker Room & Sauna Entry</li>
+                    <li><i class="fas fa-check"></i> 5 Weekly Group Classes</li>
+                    <li><i class="fas fa-check"></i> 1 Personal Progress Assessment</li>
+                    <li class="disabled"><i class="fas fa-times"></i> Fully Tailored Nutritional App</li>
+                </ul>
+                <button class="btn btn-primary plan-btn" data-plan="Pro">Select Plan</button>
+            </div>
+
+            <!-- Elite Plan -->
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>ELITE</h3>
+                    <div class="price">
+                        <span class="currency">₹</span>3,499<span class="duration">/month</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Full 24/7 VIP Access</li>
+                    <li><i class="fas fa-check"></i> Complete Free & Plate Access</li>
+                    <li><i class="fas fa-check"></i> Full Premium Sauna & Wellness</li>
+                    <li><i class="fas fa-check"></i> Unlimited Group Fitness Classes</li>
+                    <li><i class="fas fa-check"></i> Unlimited Guided Training Hours</li>
+                    <li><i class="fas fa-check"></i> Elite Custom Diet Integration</li>
+                </ul>
+                <button class="btn btn-secondary plan-btn" data-plan="Elite">Select Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section id="bmi" class="bmi-section section-padding reveal">
+        <div class="bmi-grid">
+            <div class="bmi-info">
+                <div class="section-header">
+                    <span class="section-subtitle">METRIC ANALYSIS</span>
+                    <h2 class="section-title">CALCULATE YOUR BODY MASS INDEX</h2>
+                    <p class="section-description">Understand your relative weight metrics using our body mass scaling tool. Please note, this is an entry-level evaluation and does not take distinct muscle mass distribution into account.</p>
+                </div>
+
+                <!-- Interactive Scale Graphic -->
+                <div class="bmi-scale-container">
+                    <div class="bmi-scale-labels">
+                        <span>Underweight (&lt;18.5)</span>
+                        <span>Normal (18.5-24.9)</span>
+                        <span>Overweight (25-29.9)</span>
+                        <span>Obese (&ge;30)</span>
+                    </div>
+                    <div class="bmi-visual-scale">
+                        <div class="scale-segment underweight"></div>
+                        <div class="scale-segment normal"></div>
+                        <div class="scale-segment overweight"></div>
+                        <div class="scale-segment obese"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bmi-calculator-box">
+                <h3>BMI CALCULATOR</h3>
+                <form id="bmiForm">
+                    <div class="input-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" placeholder="Enter height in cm" required min="100" max="250">
+                    </div>
+                    <div class="input-group">
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" placeholder="Enter weight in kg" required min="30" max="250">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">CALCULATE BMI</button>
+                </form>
+
+                <div id="bmiResult" class="bmi-result-card hidden">
+                    <h4>Your Result</h4>
+                    <div class="result-number"><span id="bmiValue">00.0</span></div>
+                    <p class="result-category">Category: <strong id="bmiCategory">--</strong></p>
+                    <p class="result-feedback" id="bmiFeedback">Enter your metrics and press calculate to view your standard category.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding reveal">
+        <div class="section-header center-align">
+            <span class="section-subtitle">TESTIMONIALS</span>
+            <h2 class="section-title">WHAT OUR MEMBERS SAY</h2>
+        </div>
+
+        <div class="testimonial-slider-container">
+            <div class="testimonial-track" id="testimonialTrack">
+                <!-- Slide 1 -->
+                <div class="testimonial-slide">
+                    <div class="testimonial-card-inner">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"IRONFIT changed the entire dynamic of my strength training. The equipment choice is top-notch, and the environment pushes me to do my best every single day. Worth every rupee."</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop" alt="Rohan Sharma">
+                            <div>
+                                <h4>Rohan Sharma</h4>
+                                <span>Member Since 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="testimonial-slide">
+                    <div class="testimonial-card-inner">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The training atmosphere here is incredible. The coaches are extremely knowledgeable, and the nutrition plans provided actually fit my high-stress corporate schedule easily."</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" alt="Kabir Mehta">
+                            <div>
+                                <h4>Kabir Mehta</h4>
+                                <span>Powerlifter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="testimonial-slide">
+                    <div class="testimonial-card-inner">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"I joined to complete a post-injury recovery protocol. Coach Emma walked me through every dynamic movement perfectly, and I've rebuilt all my baseline stability back."</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop" alt="Ananya Sen">
+                            <div>
+                                <h4>Ananya Sen</h4>
+                                <span>Marathon Runner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="testimonial-slide">
+                    <div class="testimonial-card-inner">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"IRONFIT sets a different benchmark for high end training facilities. Super clean lockers, top line structural platforms, and an extremely professional, non-congested floor."</p>
+                        <div class="testimonial-user">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" alt="Vikram Singh">
+                            <div>
+                                <h4>Vikram Singh</h4>
+                                <span>Business Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control prev" id="carouselPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-control next" id="carouselNext"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding reveal">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="section-header">
+                    <span class="section-subtitle">GET IN TOUCH</span>
+                    <h2 class="section-title">READY TO LEVEL UP?</h2>
+                    <p class="section-description">Drop us a line below or visit our facility during working operational hours. We are here to support your pathway to performance improvement.</p>
+                </div>
+
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Sector-5, Block C, Salt Lake, Kolkata, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Support</h4>
+                            <p>membership@ironfit.in</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Sat: 5:00 AM - 11:00 PM <br> Sunday: 7:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="John Doe">
+                            <span class="error-msg" id="nameError">Name is required</span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com">
+                            <span class="error-msg" id="emailError">Please enter a valid email</span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="9876543210">
+                            <span class="error-msg" id="phoneError">Must be a valid 10-digit number</span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="4" placeholder="How can we help you?"></textarea>
+                            <span class="error-msg" id="messageError">Message cannot be empty</span>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">SUBMIT MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col footer-about">
+                <a href="#home" class="logo">
+                    IRON<span>FIT</span>
+                </a>
+                <p>IRONFIT is built around athletic performance and state-of-the-art facilities. Discover clean, luxury environments designed specifically to optimize your athletic routines.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#trainers">Expert Trainers</a></li>
+                    <li><a href="#pricing">Pricing Plans</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Our Programs</h3>
+                <ul class="footer-links">
+                    <li><a href="#programs">Strength Training</a></li>
+                    <li><a href="#programs">Muscle Building</a></li>
+                    <li><a href="#programs">Weight Loss</a></li>
+                    <li><a href="#programs">CrossFit Sets</a></li>
+                    <li><a href="#programs">Personal Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to stay informed with scheduling modifications, events, and performance optimization guides.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 IRONFIT Premium Gym. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS Link -->
+    <script src="script.js"></script>
+</body>
+</html>
